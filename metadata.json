@@ -1,0 +1,8 @@
+{
+  "name": "Gab Prix Contrôl",
+  "description": "Une application citoyenne pour comparer les prix réels en magasin avec les prix officiels et signaler les anomalies à la DGCCRF.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
